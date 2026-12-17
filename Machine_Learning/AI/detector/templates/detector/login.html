@@ -1,0 +1,5 @@
+{% extends 'detector/base.html' %}
+{% block title %}Log in | ScamShield AI{% endblock %}
+{% block content %}
+<section class="auth-shell"><div class="auth-aside"><p class="eyebrow">YOUR PERSONAL CHECKPOINT</p><h1>Stay a step<br>ahead.</h1><p>Sign in to see your analysis history and weekly activity.</p></div><div class="auth-panel"><p class="eyebrow">WELCOME BACK</p><h2>Log in</h2><form method="post" class="stack-form">{% csrf_token %}{% if form.non_field_errors %}<div class="form-errors">{{ form.non_field_errors }}</div>{% endif %}{% for field in form %}<div class="field-wrap"><label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{% if field.errors %}<div class="field-error">{{ field.errors }}</div>{% endif %}</div>{% endfor %}<button class="button-primary w-100" type="submit">Log in <span aria-hidden="true">&#8594;</span></button></form><p class="auth-foot">New here? <a href="{% url 'detector:register' %}">Create an account</a></p></div></section>
+{% endblock %}

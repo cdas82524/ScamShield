@@ -1,0 +1,29 @@
+{% extends 'detector/base.html' %}
+{% block title %}ScamShield AI | Pause before you pay{% endblock %}
+{% block content %}
+<section class="home-hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="live-dot"></span> BUILT FOR INDIA'S DIGITAL PAYMENTS</div>
+    <h1>Pause before<br>you <span>pay.</span></h1>
+    <p class="hero-lede">Check suspicious UPI messages, call transcripts and links for common scam signals in English, Hindi and Hinglish.</p>
+    <div class="hero-actions"><a class="button-primary" href="{% url 'detector:sms' %}">Check a message <span aria-hidden="true">&#8594;</span></a><a class="button-quiet" href="{% url 'detector:register' %}">Create a free account</a></div>
+    <p class="hero-note"><span class="note-icon">i</span> Results are risk assessments, never a guarantee that a message is safe.</p>
+  </div>
+  <div class="hero-art" role="img" aria-label="Abstract secure digital payment network illustration">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+    <div class="shield-graphic"><div class="shield-inner"><span class="shield-check">&#10003;</span><span>SHIELD ACTIVE</span></div></div>
+    <div class="signal signal-top"><span class="signal-dot"></span> UPI MESSAGE <b>SCANNED</b></div>
+    <div class="signal signal-bottom"><span class="signal-bars"><i></i><i></i><i></i></span> RISK SIGNALS <b>READY</b></div>
+    <span class="art-label label-a">01 / VERIFY</span><span class="art-label label-b">TRUST, THEN TRANSFER</span>
+  </div>
+</section>
+<section class="feature-band" aria-label="Detection tools">
+  <div class="section-heading"><div><p class="eyebrow">THREE WAYS TO CHECK</p><h2>Make the next move yours.</h2></div><p>Share only what you need checked. No link is ever opened.</p></div>
+  <div class="tool-grid">
+    <a class="tool-item" href="{% url 'detector:sms' %}"><span class="tool-index">01</span><div><h3>UPI & SMS</h3><p>Spot pressure, fake rewards, payment requests and credential traps.</p></div><span class="tool-arrow">&#8599;</span></a>
+    <a class="tool-item" href="{% url 'detector:call' %}"><span class="tool-index">02</span><div><h3>Call transcript</h3><p>Review manually entered calls for impersonation and coercion.</p></div><span class="tool-arrow">&#8599;</span></a>
+    <a class="tool-item" href="{% url 'detector:url' %}"><span class="tool-index">03</span><div><h3>Suspicious URL</h3><p>Inspect a link's written address without visiting the destination.</p></div><span class="tool-arrow">&#8599;</span></a>
+  </div>
+</section>
+<section class="trust-strip"><span class="trust-mark">&#10003;</span><p><strong>A UPI PIN sends money. It never receives it.</strong> Never share an OTP, UPI PIN or screen-sharing code, even with someone claiming to be your bank.</p><a href="{% url 'detector:sms' %}">Check a message <span aria-hidden="true">&#8594;</span></a></section>
+{% endblock %}

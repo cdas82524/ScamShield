@@ -1,0 +1,61 @@
+{
+  "dataset_rows": 60,
+  "synthetic_data_note": "Curated synthetic examples only; not representative of real-world prevalence.",
+  "selected_model": "Logistic Regression",
+  "selection_metric": "3-fold stratified training CV macro-F1",
+  "holdout_confusion_matrix": [
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      3
+    ],
+    [
+      0,
+      1,
+      4
+    ]
+  ],
+  "models": [
+    {
+      "model_name": "Multinomial Naive Bayes",
+      "cv_f1_macro_mean": 0.6238637905304573,
+      "cv_f1_macro_std": 0.07742557301689759,
+      "test_precision_macro": 0.42857142857142855,
+      "test_recall_macro": 0.6,
+      "test_f1_macro": 0.5,
+      "test_accuracy": 0.6
+    },
+    {
+      "model_name": "Logistic Regression",
+      "cv_f1_macro_mean": 0.6783389450056116,
+      "cv_f1_macro_std": 0.03923614481398671,
+      "test_precision_macro": 0.42857142857142855,
+      "test_recall_macro": 0.6,
+      "test_f1_macro": 0.5,
+      "test_accuracy": 0.6
+    },
+    {
+      "model_name": "Linear SVM",
+      "cv_f1_macro_mean": 0.6783389450056116,
+      "cv_f1_macro_std": 0.03923614481398671,
+      "test_precision_macro": 0.634920634920635,
+      "test_recall_macro": 0.6666666666666666,
+      "test_f1_macro": 0.6204906204906204,
+      "test_accuracy": 0.6666666666666666
+    },
+    {
+      "model_name": "Random Forest",
+      "cv_f1_macro_mean": 0.5982603815937148,
+      "cv_f1_macro_std": 0.15464239563163468,
+      "test_precision_macro": 0.4259259259259259,
+      "test_recall_macro": 0.6,
+      "test_f1_macro": 0.49350649350649345,
+      "test_accuracy": 0.6
+    }
+  ]
+}

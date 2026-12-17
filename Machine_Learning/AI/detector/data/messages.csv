@@ -1,0 +1,61 @@
+message_id,message_text,language,scam_category,label
+1,"Your UPI payment of Rs 25000 has been received. Click here to verify your account.",English,Phishing link,2
+2,"Dear customer, your bank KYC will expire today. Update immediately to avoid account blocking.",English,KYC fraud,2
+3,"Congratulations! You won Rs 50000 cashback. Pay Rs 10 to claim your reward.",English,Cashback fraud,2
+4,"Your account will be blocked today. Share the OTP with our bank officer to keep it active.",English,OTP theft,2
+5,"UPI PIN enter karo payment receive karne ke liye.",Hinglish,UPI PIN scam,2
+6,"Aapka bank account block ho jayega. OTP bata dijiye abhi.",Hinglish,OTP theft,2
+7,"Customer care se bol raha hoon, AnyDesk install karo refund ke liye.",Hinglish,Remote access,2
+8,"Bijli connection aaj kat jayega. Turant is link se payment karo.",Hinglish,Electricity scam,2
+9,"Aapka cashback pending hai. Claim karne ke liye 10 rupaye bhejo.",Hinglish,Cashback fraud,2
+10,"Police department se bol rahe hain, digital arrest se bachne ke liye paise safe account me transfer karo.",Hinglish,Digital arrest,2
+11,"आपका बैंक खाता आज बंद हो जाएगा। ओटीपी बताइए और केवाईसी अपडेट करें।",Hindi,KYC and OTP fraud,2
+12,"यूपीआई पिन डालकर पैसे प्राप्त करें और तुरंत अनुरोध स्वीकार करें।",Hindi,UPI PIN scam,2
+13,"बधाई हो, आपने कैशबैक जीता है। इनाम पाने के लिए पहले शुल्क भेजें।",Hindi,Cashback fraud,2
+14,"बिजली कनेक्शन आज काट दिया जाएगा। इस लिंक पर तुरंत भुगतान करें।",Hindi,Electricity scam,2
+15,"आपके नाम से डिजिटल अरेस्ट वारंट है। मामला बंद करने के लिए राशि ट्रांसफर करें।",Hindi,Digital arrest,2
+16,"Your parcel is held. Pay the small customs fee at this link now.",English,Phishing link,2
+17,"We are from bank security. Install remote support and read the code on screen.",English,Remote access,2
+18,"Refund is pending. Approve this collect request and enter your UPI PIN.",English,Collect request,2
+19,"Aapka account suspend ho sakta hai. Verification ke liye OTP share karo.",Hinglish,OTP theft,2
+20,"KYC update karna zaroori hai warna account band hoga. Is link par login karo.",Hinglish,KYC fraud,2
+21,"Your KYC needs an update. Please call the number in this unsolicited message.",English,KYC pressure,1
+22,"Aapka cashback pending hai, details check karne ke liye link dekhiye.",Hinglish,Cashback bait,1
+23,"Your bank account may be suspended if your details are not reviewed soon.",English,Account threat,1
+24,"प्रिय ग्राहक, केवाईसी अपडेट की सूचना के लिए कृपया शाखा से संपर्क करें।",Hindi,KYC reference,1
+25,"Customer care se bol raha hoon. Aap app me request check kar lena.",Hinglish,Impersonation cue,1
+26,"Your electricity bill is due today. Review the amount in your official provider app.",English,Payment reminder,1
+27,"Aapke naam se payment request aayi hai. Accept karne se pehle verify kar lena.",Hinglish,Collect request,1
+28,"बैंक से सूचना: अपना खाता विवरण केवल आधिकारिक ऐप में जांचें।",Hindi,Bank notice,1
+29,"Your account alert mentions a new device. Contact your bank using its official number.",English,Account alert,1
+30,"इनाम का संदेश मिला है, लेकिन स्रोत की पुष्टि किए बिना लिंक न खोलें।",Hindi,Reward claim,1
+31,"An unknown caller claims to be from customer support and asks for a callback.",English,Impersonation cue,1
+32,"KYC update ka message aaya hai, main bank branch se verify karunga.",Hinglish,KYC reference,1
+33,"Your UPI collect request is waiting. Check the sender before approving anything.",English,Collect request,1
+34,"Aapko cashback ka SMS mila hai, par maine koi link open nahi kiya.",Hinglish,Cashback reference,1
+35,"संदिग्ध कॉल में अधिकारी बनकर पैसे मांगे गए, मैंने भुगतान नहीं किया।",Hindi,Impersonation cue,1
+36,"Your package fee notice has a shortened link. Verify with the courier directly.",English,Short link warning,1
+37,"OTP मांगा गया था, मैंने साझा नहीं किया और बैंक को सूचित किया।",Hindi,OTP reference,1
+38,"Mujhe bank ke naam se call aaya tha aur unhone remote app install karne ko kaha.",Hinglish,Remote access cue,1
+39,"Your electricity provider sent a payment reminder; check the official app for details.",English,Payment reminder,1
+40,"बैंक का संदेश संदिग्ध लग रहा है, आधिकारिक नंबर पर पुष्टि करें।",Hindi,Bank notice,1
+41,"INR 850 debited from your account ending 1042. Ref TXN483920. If not you, call your bank.",English,Genuine transaction,0
+42,"UPI transaction successful. Rs 450 paid to Riya. UPI ref 284701926531.",English,Genuine UPI,0
+43,"Your account was credited Rs 1200 from salary. Ref 771028. Do not reply to this message.",English,Genuine credit,0
+44,"Rs 300 debited via UPI from account ending 3921. Transaction ref 902110.",English,Genuine debit,0
+45,"Payment received from Arjun, UPI txn reference 771920. No action is needed.",English,Genuine payment,0
+46,"Your electricity bill payment of Rs 980 was received. Receipt number 410028.",English,Genuine bill,0
+47,"Aapne Rs 250 ka UPI payment kiya. Transaction ID 837261. Dhanyavaad.",Hinglish,Genuine UPI,0
+48,"Aapke account me salary credit hui hai Rs 32000. Ref 716204.",Hinglish,Genuine credit,0
+49,"UPI se Rs 180 bheje gaye. Transaction successful, reference 903152.",Hinglish,Genuine UPI,0
+50,"Aapka electricity bill payment receive hua. Receipt number 583021.",Hinglish,Genuine bill,0
+51,"आपके खाते से 500 रुपये डेबिट हुए। लेनदेन संदर्भ संख्या २०७४१२।",Hindi,Genuine debit,0
+52,"आपके खाते में १५०० रुपये जमा हुए। संदर्भ संख्या ६२९३१०।",Hindi,Genuine credit,0
+53,"यूपीआई भुगतान सफल। लेनदेन संख्या ४८२७१९।",Hindi,Genuine UPI,0
+54,"बिजली बिल का भुगतान प्राप्त हुआ। रसीद संख्या ७८१५३२।",Hindi,Genuine bill,0
+55,"Your UPI payment of Rs 120 to Neha is complete. Reference number 514092.",English,Genuine UPI,0
+56,"Rs 2600 credited to your account ending 8810. Transaction reference 004172.",English,Genuine credit,0
+57,"Aapke UPI account se Rs 99 debit hue. Ref ID 721608.",Hinglish,Genuine debit,0
+58,"आपका यूपीआई लेनदेन सफल रहा। संदर्भ संख्या ९२१६४०।",Hindi,Genuine UPI,0
+59,"Water bill payment successful. Rs 640 received, receipt reference 261903.",English,Genuine bill,0
+60,"Aapne dukaan par Rs 75 UPI se pay kiye. Transaction reference 468290.",Hinglish,Genuine UPI,0

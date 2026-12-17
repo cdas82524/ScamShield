@@ -1,0 +1,8 @@
+<section class="result-panel result-{{ result.label }}" aria-live="polite">
+  <div class="result-top"><div><p class="eyebrow">ASSESSMENT</p><h2>{{ result.label_name }}</h2></div><div class="risk-score"><strong>{{ result.risk_score }}</strong><span>RISK / 100</span></div></div>
+  <div class="risk-track" role="meter" aria-label="Advisory risk score" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ result.risk_score }}"><span style="width: {{ result.risk_score }}%"></span></div>
+  <p class="result-disclaimer">Risk score is a rule-based estimate, not model confidence or proof of fraud.</p>
+  <div class="result-details"><div><span class="detail-label">LANGUAGE</span><strong>{{ result.language }}</strong></div><div><span class="detail-label">PATTERN</span><strong>{{ result.category }}</strong></div></div>
+  <div class="result-explanation"><h3>Why this result</h3><p>{{ result.explanation }}</p>{% if result.phrases %}<div class="phrase-list">{% for phrase in result.phrases %}<span>{{ phrase }}</span>{% endfor %}</div>{% endif %}</div>
+  <div class="recommendations"><h3>What to do next</h3><ul>{% for recommendation in result.recommendations %}<li>{{ recommendation }}</li>{% endfor %}</ul></div>
+</section>
